@@ -59,7 +59,7 @@ RUN ARTEX_SKIP_FRONTEND=1 \
 # (their arm64 assets are macOS builds). On an arm64 host, build and run the
 # image as linux/amd64 (DOCKER_DEFAULT_PLATFORM=linux/amd64); the stage fails
 # with a clear message instead of installing a different toolchain.
-FROM --platform=$BUILDPLATFORM debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc AS tools
+FROM --platform=$BUILDPLATFORM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS tools
 ARG TARGETARCH
 ARG AGAVE_VERSION=v3.1.10
 ARG AGAVE_SHA256_AMD64=a7205ff29bcf0f7199740225ecae2b85a28ea9668892d5ec21bd9749882984a1
