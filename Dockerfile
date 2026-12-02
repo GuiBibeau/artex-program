@@ -108,7 +108,7 @@ FROM rust:1.96.0-slim-bookworm@sha256:4732ca96fd086cb9be682050c3f0176288eebaac2b
 # Debian trixie (glibc 2.41): the Anchor 1.1.2 release binary requires glibc 2.39,
 # which bookworm (2.36) does not have. Every other binary here is built against an
 # older glibc and runs on a newer one.
-FROM python:3.12-slim-trixie@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+FROM python:3.15-slim-trixie@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 ARG TARGETARCH
 # Shell basics for the agents, plus a C toolchain and the headers a program
 # build needs (cargo-build-sbf, anchor build).
